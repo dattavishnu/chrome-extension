@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Video URL Verifier",
+  "version": "1.0",
+  "description": "Reads the current tab's URL, sends it in a POST request to verify, and displays the response.",
+  "permissions": [
+    "activeTab",
+    "tabs",
+    "http://localhost:5000/*",
+    "https://undealt-hagiographic-larry.ngrok-free.dev/api/verify?Content-Type=application/json"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

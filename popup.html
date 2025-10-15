@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Video URL Verifier</title>
+  <style>
+    body {
+      width: 300px;
+      padding: 10px;
+      font-family: Arial, sans-serif;
+    }
+    button {
+      padding: 8px;
+      margin-bottom: 10px;
+      width: 100%;
+    }
+    #url {
+      margin-bottom: 10px;
+      word-wrap: break-word;
+    }
+    #response {
+      white-space: pre-wrap;
+      background: #f0f0f0;
+      padding: 10px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div id="url">Loading URL...</div>
+  <button id="verifyBtn">Verify Video URL</button>
+  <div id="response">Response will appear here</div>
+  <script src="popup.js"></script>
+</body>
+</html>
